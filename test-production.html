@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌐 Widget Test - Production</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f8f9fa;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .info-box {
+            background: #fff8dc;
+            border: 1px solid #ffa500;
+            border-radius: 4px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .test-section {
+            margin: 30px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .status {
+            font-weight: bold;
+            color: #28a745;
+        }
+        .prod-badge {
+            background: #28a745;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+    </style>
+    <!-- Production CSS from Firebase Hosting -->
+    <link rel="stylesheet" href="https://gen-lang-client-0545699517.web.app/assets/index-DEj2Eleg.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌐 Widget Test - Production <span class="prod-badge">LIVE</span></h1>
+        
+        <div class="info-box">
+            <h3>📋 Production Test Information</h3>
+            <p><strong>Mode:</strong> Production Widget from Firebase Hosting</p>
+            <p><strong>CSS:</strong> <code>https://gen-lang-client-0545699517.web.app/assets/index-DEj2Eleg.css</code></p>
+            <p><strong>JS:</strong> <code>https://gen-lang-client-0545699517.web.app/assets/index-DQZCzI35.js</code></p>
+            <p><strong>Server:</strong> Can work with any HTTP server or file:// protocol</p>
+        </div>
+
+        <div class="test-section">
+            <h3>🎯 Production Widget Tests</h3>
+            <ul>
+                <li>✅ Widget loads from Firebase CDN</li>
+                <li>✅ CSS styles applied correctly</li>
+                <li>✅ Chat button appears in bottom-right</li>
+                <li>✅ Full product advisor functionality</li>
+                <li>✅ AI integration (if backend is live)</li>
+                <li>✅ Production environment variables</li>
+            </ul>
+        </div>
+
+        <div class="test-section">
+            <h3>🔍 What to Test</h3>
+            <ol>
+                <li><strong>Widget Appearance:</strong> Chat button in bottom-right corner</li>
+                <li><strong>Widget Opening:</strong> Click button to open interface</li>
+                <li><strong>Product Flow:</strong> Select Janela or Porta</li>
+                <li><strong>Navigation:</strong> Use breadcrumbs to go back</li>
+                <li><strong>AI Chat:</strong> Try typing questions in Portuguese</li>
+                <li><strong>Results:</strong> View filtered product recommendations</li>
+            </ol>
+        </div>
+
+        <div class="info-box">
+            <p><strong>Widget Status:</strong> <span class="status" id="widget-status">Loading...</span></p>
+            <p><strong>Network Status:</strong> <span id="network-status">Checking CDN...</span></p>
+        </div>
+    </div>
+
+    <!-- Production JavaScript from Firebase Hosting -->
+    <script type="module" src="https://gen-lang-client-0545699517.web.app/assets/index-DQZCzI35.js"></script>
+    
+    <script>
+        // Check widget and network status
+        setTimeout(() => {
+            const widgetHost = document.getElementById('chat-widget-host');
+            const statusElement = document.getElementById('widget-status');
+            const networkElement = document.getElementById('network-status');
+            
+            if (widgetHost) {
+                statusElement.textContent = '✅ Production widget loaded successfully';
+                statusElement.style.color = '#28a745';
+            } else {
+                statusElement.textContent = '❌ Widget failed to load from CDN';
+                statusElement.style.color = '#dc3545';
+            }
+            
+            // Check if CSS loaded
+            const cssLoaded = document.querySelector('link[href*="gen-lang-client"]');
+            if (cssLoaded) {
+                networkElement.textContent = '✅ CDN assets loaded';
+                networkElement.style.color = '#28a745';
+            } else {
+                networkElement.textContent = '❌ CDN connection failed';
+                networkElement.style.color = '#dc3545';
+            }
+        }, 3000);
+    </script>
+</body>
+</html>

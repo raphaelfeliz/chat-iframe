@@ -1,0 +1,178 @@
+<!DOCTYPE html><!DOCTYPE html>
+
+<html lang="en"><html lang="en">
+
+<head><head>
+
+    <meta charset="UTF-8">    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🧪 Widget Test - Local Build</title>    <title>Local Widget Test</title>
+
+    <style>    <style>
+
+        body {        body {
+
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;            font-family: Arial, sans-serif;
+
+            margin: 0;            margin: 20px;
+
+            padding: 20px;            background-color: #f5f5f5;
+
+            background: #f8f9fa;        }
+
+            line-height: 1.6;        .test-container {
+
+        }            max-width: 800px;
+
+        .container {            margin: 0 auto;
+
+            max-width: 800px;            padding: 20px;
+
+            margin: 0 auto;            background: white;
+
+            background: white;            border-radius: 8px;
+
+            padding: 30px;            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+
+            border-radius: 8px;        }
+
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);        .info-box {
+
+        }            background: #e3f2fd;
+
+        .info-box {            border: 1px solid #2196f3;
+
+            background: #e3f2fd;            border-radius: 4px;
+
+            border: 1px solid #2196f3;            padding: 15px;
+
+            border-radius: 4px;            margin: 20px 0;
+
+            padding: 15px;        }
+
+            margin: 20px 0;        .warning-box {
+
+        }            background: #fff3e0;
+
+        .test-section {            border: 1px solid #ff9800;
+
+            margin: 30px 0;            border-radius: 4px;
+
+            padding: 20px;            padding: 15px;
+
+            border: 1px solid #ddd;            margin: 20px 0;
+
+            border-radius: 5px;        }
+
+        }    </style>
+
+        .status {    <!-- Link to the locally built widget CSS -->
+
+            font-weight: bold;    <link rel="stylesheet" href="./dist/assets/index-C0tFbL3q.css">
+
+            color: #28a745;</head>
+
+        }<body>
+
+    </style>    <div class="test-container">
+
+    <!-- Local build CSS -->        <h1>🧪 Local Widget Test Page</h1>
+
+    <link rel="stylesheet" href="dist/assets/index-hpi1T96u.css">        
+
+</head>        <div class="info-box">
+
+<body>            <h3>✅ Testing Local Build</h3>
+
+    <div class="container">            <p>This page tests the widget using locally built assets from the <code>dist/</code> folder.</p>
+
+        <h1>🧪 Widget Test - Local Build</h1>            <p><strong>CSS:</strong> <code>./dist/assets/index-C0tFbL3q.css</code></p>
+
+                    <p><strong>JS:</strong> <code>./dist/assets/index-DI8QBCbc.js</code></p>
+
+        <div class="info-box">        </div>
+
+            <h3>📋 Test Information</h3>
+
+            <p><strong>Mode:</strong> Local Development Build</p>        <div class="warning-box">
+
+            <p><strong>CSS:</strong> <code>dist/assets/index-hpi1T96u.css</code></p>            <h3>⚠️ Note about API Calls</h3>
+
+            <p><strong>JS:</strong> <code>dist/assets/index-UDbmECQD.js</code></p>            <p>The widget will attempt to make API calls to the Firebase Functions. Make sure your <code>.env</code> file is properly configured with:</p>
+
+            <p><strong>Server:</strong> Local HTTP server required</p>            <ul>
+
+        </div>                <li><code>VITE_API_URL</code> - Your Firebase Functions URL</li>
+
+                <li><code>VITE_WIDGET_API_KEY</code> - Your API key</li>
+
+        <div class="test-section">            </ul>
+
+            <h3>✅ Widget Functionality Tests</h3>        </div>
+
+            <ul>
+
+                <li>Chat button should appear in bottom-right corner</li>        <h2>Widget Test Area</h2>
+
+                <li>Click button to open widget interface</li>        <p>The chat widget should appear as a floating button in the bottom-right corner of the page.</p>
+
+                <li>Test product category selection (Janela vs Porta)</li>        <p>Click the chat icon to open the product advisor and test the functionality.</p>
+
+                <li>Navigate through progressive questions</li>        
+
+                <li>Test breadcrumb navigation</li>        <h3>Test Scenarios:</h3>
+
+                <li>Check if product results display</li>        <ul>
+
+                <li>Try free-text questions (if AI backend is configured)</li>            <li>Click the chat button to open the widget</li>
+
+            </ul>            <li>Navigate through the product selection questions</li>
+
+        </div>            <li>Try asking free-text questions like "Preciso de uma janela para o quarto"</li>
+
+            <li>Test the breadcrumb navigation</li>
+
+        <div class="test-section">            <li>Check if product results are displayed correctly</li>
+
+            <h3>🔧 Technical Tests</h3>        </ul>
+
+            <ul>    </div>
+
+                <li>Check browser console for errors</li>    
+
+                <li>Verify CSS loads correctly</li>    <!-- The widget's JavaScript entry point (locally built) -->
+
+                <li>Test responsive behavior (resize window)</li>    <script type="module" src="./dist/assets/index-DI8QBCbc.js"></script>
+
+                <li>Check Shadow DOM isolation</li></body>
+
+            </ul></html>
+        </div>
+
+        <div class="info-box">
+            <p><strong>Status:</strong> <span class="status" id="widget-status">Checking...</span></p>
+        </div>
+    </div>
+
+    <!-- Local build JavaScript -->
+    <script type="module" src="dist/assets/index-UDbmECQD.js"></script>
+    
+    <script>
+        // Check widget status
+        setTimeout(() => {
+            const widgetHost = document.getElementById('chat-widget-host');
+            const statusElement = document.getElementById('widget-status');
+            
+            if (widgetHost) {
+                statusElement.textContent = '✅ Widget loaded successfully';
+                statusElement.style.color = '#28a745';
+            } else {
+                statusElement.textContent = '❌ Widget failed to load';
+                statusElement.style.color = '#dc3545';
+            }
+        }, 2000);
+    </script>
+</body>
+</html>

@@ -61,9 +61,17 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Step 4: Link CSS Inside Shadow DOM ---
     const styleLink = document.createElement('link');
     styleLink.rel = 'stylesheet';
-    // --- !!! IMPORTANT: USE THE ABSOLUTE URL NOW !!! ---
-    // This MUST be replaced with the CSS filename from the `dist/assets` folder after each build.
-    styleLink.href = 'https://gen-lang-client-0545699517.web.app/assets/index-hpi1T96u.css';
+    // --- !!! IMPORTANT: DYNAMIC CSS PATH !!! ---
+    // Check if we're running locally and use local CSS, otherwise use Firebase hosting
+    const isLocalhost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+    
+    if (isLocalhost) {
+      // Use local CSS for testing
+      styleLink.href = 'dist/assets/index-C0tFbL3q.css';
+    } else {
+      // Use Firebase hosting CSS for production
+      styleLink.href = 'https://gen-lang-client-0545699517.web.app/assets/index-C0tFbL3q.css';
+    }
     // --- DEBUG LOG & BUILD REMINDER ---
     console.warn(
       `[Widget] Loading CSS: ${styleLink.href}. ` +
